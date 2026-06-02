@@ -1,0 +1,25 @@
+[0m10:49:28.463351 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014B6A8F6B70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014B6E8B7650>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000014B6D6F0D70>]}
+
+
+============================== 10:49:28.496940 | 2e7d4a94-2177-4b67-a7f5-761f6a1a2818 ==============================
+[0m10:49:28.496940 [info ] [MainThread]: Running with dbt=1.11.11
+[0m10:49:28.497852 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\E250176\\.dbt', 'indirect_selection': 'eager', 'use_colors': 'True', 'invocation_command': 'dbt init', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m10:49:28.580708 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\E250176\.dbt
+[0m10:50:43.334518 [debug] [MainThread]: Starter project path: C:\Data Engineer\AWS-dbt-snowflake2\.venv\Lib\site-packages\dbt\include\starter_project
+[0m10:50:43.359525 [info ] [MainThread]: 
+Your new dbt project "clear" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m10:50:43.360812 [info ] [MainThread]: Setting up your profile.
