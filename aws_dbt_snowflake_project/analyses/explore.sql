@@ -1,0 +1,2 @@
+select * from AIRBNB.BRONZE.BRONZE_LISTINGS
+

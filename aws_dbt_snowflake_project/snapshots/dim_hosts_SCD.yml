@@ -1,0 +1,10 @@
+snapshots:
+  - name: dim_hosts_SCD
+    relation: ref('hosts')
+    config:
+      strategy: timestamp
+      updated_at: HOST_SINCE
+      unique_key: HOST_ID
+      database: AIRBNB
+      dbt_valid_to_current: "to_date('9999-12-31')"
+      schema: silver
